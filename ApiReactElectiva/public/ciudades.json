@@ -1,0 +1,6 @@
+[
+  { "id": 1, "city": "Madrid", "pais": "España", "poblacion": 3223321, "lat": 40.4168, "lon": -3.7038 },
+  { "id": 2, "city": "Barcelona", "pais": "España", "poblacion": 1620343, "lat": 41.3874, "lon": 2.1686 },
+  { "id": 3, "city": "Valencia", "pais": "España", "poblacion": 790547, "lat": 39.4699, "lon": -0.3763 }
+]
+
